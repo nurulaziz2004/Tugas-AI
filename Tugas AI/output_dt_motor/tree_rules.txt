@@ -1,0 +1,13 @@
+|--- arus <= 7.82
+|   |--- tegangan <= 210.00
+|   |   |--- class: 1
+|   |--- tegangan >  210.00
+|   |   |--- tegangan <= 229.97
+|   |   |   |--- suhu <= 79.68
+|   |   |   |   |--- class: 0
+|   |   |   |--- suhu >  79.68
+|   |   |   |   |--- class: 1
+|   |   |--- tegangan >  229.97
+|   |   |   |--- class: 1
+|--- arus >  7.82
+|   |--- class: 1

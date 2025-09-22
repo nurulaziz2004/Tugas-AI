@@ -1,0 +1,11 @@
+Criterion = gini
+Akurasi = 0.9983
+
+              precision    recall  f1-score   support
+
+       Sehat       1.00      1.00      1.00       520
+  Bermasalah       0.99      1.00      0.99        80
+
+    accuracy                           1.00       600
+   macro avg       0.99      1.00      1.00       600
+weighted avg       1.00      1.00      1.00       600
